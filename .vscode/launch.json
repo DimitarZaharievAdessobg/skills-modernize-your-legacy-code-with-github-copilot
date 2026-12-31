@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Node.js Accounting Application",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/accounting",
+      "program": "${workspaceFolder}/src/accounting/index.js",
+      "console": "integratedTerminal"
+    }
+  ]
+}
